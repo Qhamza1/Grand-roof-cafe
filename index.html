@@ -1,97 +1,119 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>جراند روف | تحديث المنيو</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grand Roof | تحديث المنيو</title>
+<meta name="theme-color" content="#141210">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
 <style>
-  :root{--gold:#d4af37;--cream:#f5efe6;--bg:#0f0d0b}
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{
-    min-height:100vh;display:flex;align-items:center;justify-content:center;
-    background:radial-gradient(circle at 50% 0%,#241d14 0%,var(--bg) 60%);
-    color:var(--cream);font-family:'Amiri','Cormorant Garamond',Georgia,serif;
-    text-align:center;padding:28px;
-  }
-  .card{
-    max-width:460px;width:100%;padding:40px 26px;
-    border:1px solid rgba(212,175,55,.35);
-    outline:1px solid rgba(212,175,55,.15);outline-offset:8px;
-    border-radius:4px;
-  }
-  .logo{width:100px;margin:0 auto 22px;display:block}
-  .orn{color:var(--gold);letter-spacing:8px;font-size:.9rem;margin:6px 0 18px}
-  h1{font-size:1.9rem;font-weight:700;color:var(--gold);line-height:1.6}
-  .sub{font-size:1.15rem;line-height:2;opacity:.9;margin-top:6px}
-  .thanks{font-size:1.1rem;line-height:2;margin-top:22px;opacity:.85}
-  .date{
-    margin-top:26px;padding:14px 10px;
-    border-top:1px solid rgba(212,175,55,.3);
-    border-bottom:1px solid rgba(212,175,55,.3);
-  }
-  .date small{display:block;font-size:1rem;opacity:.8}
-  .date strong{
-    display:block;margin-top:4px;font-size:1.5rem;color:var(--gold);
-    font-family:'Cormorant Garamond','Amiri',serif;letter-spacing:2px;
-  }
-  .contact{margin-top:30px;font-size:1.05rem;line-height:2;opacity:.9}
-  .dev{
-    font-family:'Cormorant Garamond',Georgia,serif;
-    font-weight:600;letter-spacing:3px;color:var(--gold);font-size:1.2rem;
-  }
-  .icons{display:flex;justify-content:center;gap:18px;margin-top:16px}
-  .icons a{
-    width:52px;height:52px;border-radius:50%;
-    display:flex;align-items:center;justify-content:center;
-    border:1px solid var(--gold);color:var(--gold);
-    transition:.25s;
-  }
-  .icons a:hover,.icons a:active{background:var(--gold);color:#111;transform:translateY(-3px)}
-  .icons svg{width:24px;height:24px;fill:currentColor}
-  .num{
-    margin-top:14px;direction:ltr;font-family:'Cormorant Garamond',Georgia,serif;
-    font-size:1.1rem;letter-spacing:1px;opacity:.85;
-  }
+@font-face{font-family:PN;src:url(panorama-naskh.otf) format("opentype");font-weight:100 900;size-adjust:90%;font-display:swap}
+:root{
+  --bg:#141210;--surface:#1B1815;--tx:#EDE8DF;--tx2:#9A9288;
+  --ac:#C9A24B;--edge:rgba(201,162,75,.28);
+  --f:"Cormorant Garamond",PN,serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{
+  background:var(--bg);color:var(--tx);font-family:var(--f);
+  font-size:19px;line-height:1.7;font-weight:500;
+  display:flex;justify-content:center;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;
+  background:radial-gradient(120% 60% at 50% 0%,rgba(201,162,75,.10),transparent 60%);
+}
+.wrap{
+  position:relative;width:100%;max-width:440px;min-height:100dvh;
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:calc(44px + env(safe-area-inset-top)) 24px calc(32px + env(safe-area-inset-bottom));
+}
+.logo{
+  width:104px;height:104px;border-radius:50%;object-fit:cover;
+  border:1px solid var(--edge);padding:5px;background:var(--surface);
+}
+.brand{
+  margin-top:14px;font-family:"Cormorant Garamond",serif;font-weight:600;
+  font-size:1.05rem;letter-spacing:.32em;color:var(--ac);padding-inline-start:.32em;
+}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;width:100%;padding:36px 0}
+h1{font-size:clamp(2rem,9vw,2.6rem);line-height:1.5;font-weight:700}
+.lead{margin-top:10px;color:var(--tx2);font-size:1.08rem;line-height:1.9}
+
+.when{
+  margin-top:34px;padding:22px 18px 20px;
+  background:var(--surface);border:1px solid var(--edge);border-radius:14px;
+}
+.when .k{color:var(--tx2);font-size:1rem}
+.when .day{margin-top:2px;font-size:2.1rem;font-weight:700;color:var(--ac);line-height:1.4}
+.when .date{font-size:1.25rem;letter-spacing:.02em}
+.bar{margin-top:18px;height:3px;border-radius:3px;background:rgba(255,255,255,.07);overflow:hidden}
+.bar i{
+  display:block;height:100%;width:42%;border-radius:3px;
+  background:linear-gradient(90deg,transparent,var(--ac),transparent);
+  animation:slide 2.6s ease-in-out infinite;
+}
+@keyframes slide{0%{transform:translateX(-120%)}100%{transform:translateX(340%)}}
+
+.thanks{margin-top:26px;font-size:1.08rem;color:var(--tx)}
+
+footer{width:100%;padding-top:26px;border-top:1px solid rgba(255,255,255,.08)}
+footer p{color:var(--tx2);font-size:1rem}
+footer p b{color:var(--tx);font-weight:600;font-family:"Cormorant Garamond",serif;font-size:1.15rem;letter-spacing:.06em}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.links a{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;border-radius:12px;text-decoration:none;
+  border:1px solid var(--edge);color:var(--tx);background:var(--surface);
+  font-size:1.05rem;font-weight:600;
+}
+.links a.wa{background:var(--ac);color:#141210;border-color:var(--ac)}
+.links svg{width:21px;height:21px;fill:currentColor;flex:none}
+.links a:active{transform:scale(.98)}
+.links a:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.meta{margin-top:14px;direction:ltr;color:var(--tx2);font-family:"Cormorant Garamond",serif;font-size:1.05rem;letter-spacing:.04em}
+@media (prefers-reduced-motion:reduce){.bar i{animation:none;width:100%;opacity:.5}}
 </style>
 </head>
 <body>
-  <main class="card">
-    <img class="logo" src="logo.jpg" alt="Grand Roof" onerror="this.style.display='none'">
-    <div class="orn">✦ ✦ ✦</div>
+<div class="wrap">
+  <img class="logo" src="logo.jpg" alt="Grand Roof" onerror="this.style.visibility='hidden'">
+  <div class="brand">GRAND ROOF</div>
 
-    <h1>يتم الآن تحديث المنيو بالكامل</h1>
-    <p class="sub">نعمل على تجهيز تجربة جديدة تليق بكم في جراند روف</p>
+  <main>
+    <h1>نجهّز لكم منيو جديد</h1>
+    <p class="lead">المنيو متوقف مؤقتًا أثناء التحديث الكامل.</p>
 
-    <p class="thanks">
-      نشكركم على ثقتكم وزيارتكم الدائمة،<br>
-      ونعتذر عن أي إزعاج، ونعدكم بمنيو أجمل.
-    </p>
+    <section class="when" aria-label="موعد التحديث">
+      <div class="k">موعد التحديث القادم</div>
+      <div class="day">الخميس</div>
+      <div class="date">١٠ ديسمبر ٢٠٢٦</div>
+      <div class="bar" aria-hidden="true"><i></i></div>
+    </section>
 
-    <div class="date">
-      <small>موعد التحديث القادم</small>
-      <strong>الخميس ١٠ / ١٢ / ٢٠٢٦</strong>
-    </div>
-
-    <p class="contact">
-      للتواصل والاستفسار يُرجى التواصل مع المطوّر<br>
-      <span class="dev">HAMZA</span>
-    </p>
-
-    <div class="icons">
-      <!-- Instagram -->
-      <a href="https://instagram.com/q_7vmza" target="_blank" rel="noopener" aria-label="Instagram">
-        <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
-      </a>
-      <!-- WhatsApp -->
-      <a href="https://wa.me/201066350362" target="_blank" rel="noopener" aria-label="WhatsApp">
-        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l505-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.2-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.2 2 3.100 4.900 4.300 1.800.8 2.500.8 3.400.7.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.2-.3-.2-.6-.4z"/></svg>
-      </a>
-    </div>
-
-    <p class="num">+20 106 635 0362</p>
+    <p class="thanks">شكرًا لصبركم وثقتكم في جراند روف.</p>
   </main>
+
+  <footer>
+    <p>للتواصل والاستفسار يرجى التواصل مع المطوّر <b>HAMZA</b></p>
+    <div class="links">
+      <a class="wa" href="https://wa.me/201066350362" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        واتساب
+      </a>
+      <a href="https://instagram.com/q_7vmza" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+        إنستجرام
+      </a>
+    </div>
+    <div class="meta">+20 106 635 0362 &nbsp;·&nbsp; @q_7vmza</div>
+  </footer>
+</div>
 </body>
 </html>
