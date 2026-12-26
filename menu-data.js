@@ -3,17 +3,17 @@ var ING={"عيش بريوش":"Brioche bun","خس":"Lettuce","خيار":"Cucumber
 var SMASH_BASE=["عيش بريوش","خس","خيار"];
 var MENU=[
 {id:"smash",ar:"سماش برجر",en:"Smash Burger",tab:"SMASH",badge:{ar:"الأكثر طلباً",en:"BESTSELLER"},items:[
-{n:"CLASSIC SMASH",a:"كلاسيك سماش",img:"06-classic-smash",ing:SMASH_BASE.concat(["صوص بيج تيستي","صوص شيدر","بصل كريسبي","قطعة السماش"]),p:{S:120,D:180,T:210}},
-{n:"RANCHER SMASH",a:"رانشر سماش",img:"07-rancher-smash",ing:SMASH_BASE.concat(["صوص رانش","صوص شيدر","بصل كريسبي","جرجير","قطعة السماش"]),p:{S:130,D:185,T:220}},
-{n:"SAMURAI SMASH",a:"ساموراي سماش",img:"08-samurai-smash",sp:1,ing:SMASH_BASE.concat(["صوص ساموراي حار","صوص شيدر","بصل كريسبي","هالبينو","قطعة السماش"]),p:{S:140,D:185,T:220}},
-{n:"CHEESY MUSHROOM SMASH",a:"تشيزي ماشروم سماش",img:"09-cheesy-mushroom-smash",ing:SMASH_BASE.concat(["صوص باربيكيو","صوص شيدر","بصل كريسبي","مشروم","قطعة السماش"]),p:{S:145,D:195,T:230}},
-{n:"BLACK BECON",a:"بلاك بيكون",img:"10-black-becon",sp:1,ing:SMASH_BASE.concat(["صوص بوسطن","صوص شيدر","بصل متبل","شرائح البيف بيكون"]),p:{S:150,D:200,T:250}}]},
+{n:"CLASSIC SMASH",a:"كلاسيك سماش",img:"06-classic-smash",ing:SMASH_BASE.concat(["صوص بيج تيستي","صوص شيدر","بصل كريسبي","قطعة السماش"]),p:{S:135,D:195,T:225}},
+{n:"RANCHER SMASH",a:"رانشر سماش",img:"07-rancher-smash",ing:SMASH_BASE.concat(["صوص رانش","صوص شيدر","بصل كريسبي","جرجير","قطعة السماش"]),p:{S:145,D:200,T:235}},
+{n:"SAMURAI SMASH",a:"ساموراي سماش",img:"08-samurai-smash",sp:1,ing:SMASH_BASE.concat(["صوص ساموراي حار","صوص شيدر","بصل كريسبي","هالبينو","قطعة السماش"]),p:{S:155,D:200,T:235}},
+{n:"CHEESY MUSHROOM SMASH",a:"تشيزي ماشروم سماش",img:"09-cheesy-mushroom-smash",ing:SMASH_BASE.concat(["صوص باربيكيو","صوص شيدر","بصل كريسبي","مشروم","قطعة السماش"]),p:{S:160,D:210,T:245}},
+{n:"BLACK BECON",a:"بلاك بيكون",img:"10-black-becon",sp:1,ing:SMASH_BASE.concat(["صوص بوسطن","صوص شيدر","بصل متبل","شرائح البيف بيكون"]),p:{S:165,D:215,T:265}}]},
 {id:"chicken",ar:"تشيكن برجر",en:"Chicken Burger",tab:"CHICKEN",badge:{ar:"المفضل",en:"SIGNATURE"},items:[
-{n:"CLASSIC CHICKEN",a:"كلاسيك تشيكن",img:"01-classic-chicken",ing:SMASH_BASE.concat(["صوص بلاك بير","صوص شيدر","قطعة التشيكن"]),p:{S:120,D:180}},
-{n:"BUFFALO CHICKEN",a:"بافلو تشيكن",img:"02-buffalo-chicken",ing:SMASH_BASE.concat(["صوص بافلو","صوص شيدر","قطعة التشيكن"]),p:{S:130,D:190}},
-{n:"CHILI CHICKEN",a:"تشيلي تشيكن",img:"03-chili-chicken",sp:1,ing:SMASH_BASE.concat(["صوص سويت شيلي","هالبينو","صوص شيدر","قطعة التشيكن"]),p:{S:135,D:190}},
-{n:"SMOKY CHICKEN",a:"سموكي تشيكن",img:"04-smoky-chicken",ing:SMASH_BASE.concat(["صوص رانش","صوص شيدر","قطعة رومي مدخن","قطعة التشيكن"]),p:{S:140,D:200}},
-{n:"COLESLAW CHICKEN",a:"كولسلو تشيكن",img:"05-coleslaw-chicken",ing:["عيش بريوش","كولسلو","صوص شيدر","قطعة التشيكن"],p:{S:140,D:185}}]},
+{n:"CLASSIC CHICKEN",a:"كلاسيك تشيكن",img:"01-classic-chicken",ing:SMASH_BASE.concat(["صوص بلاك بير","صوص شيدر","قطعة التشيكن"]),p:{S:135,D:195}},
+{n:"BUFFALO CHICKEN",a:"بافلو تشيكن",img:"02-buffalo-chicken",ing:SMASH_BASE.concat(["صوص بافلو","صوص شيدر","قطعة التشيكن"]),p:{S:145,D:205}},
+{n:"CHILI CHICKEN",a:"تشيلي تشيكن",img:"03-chili-chicken",sp:1,ing:SMASH_BASE.concat(["صوص سويت شيلي","هالبينو","صوص شيدر","قطعة التشيكن"]),p:{S:150,D:205}},
+{n:"SMOKY CHICKEN",a:"سموكي تشيكن",img:"04-smoky-chicken",ing:SMASH_BASE.concat(["صوص رانش","صوص شيدر","قطعة رومي مدخن","قطعة التشيكن"]),p:{S:155,D:215}},
+{n:"COLESLAW CHICKEN",a:"كولسلو تشيكن",img:"05-coleslaw-chicken",ing:["عيش بريوش","كولسلو","صوص شيدر","قطعة التشيكن"],p:{S:155,D:200}}]},
 {id:"rap",ar:"راب وبوكسات",en:"Rap & Boxes",tab:"WRAPS & BOXES",items:[
 {n:"RAP SPICY",a:"راب سبايسي",img:"12-rap-spicy",sp:1,ing:["عيش تورتيلا","قطعة تشيكن","صوص سويت شيلي","خس","خيار","شيدر","هالبينو"],price:120},
 {n:"RAP ORIGINAL",a:"راب أوريجنال",img:"11-rap-original",ing:["عيش تورتيلا","قطعة تشيكن","مايونيز","شيدر","خس","خيار"],price:110},
