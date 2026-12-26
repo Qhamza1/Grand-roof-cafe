@@ -1,18 +1,19 @@
 {
-  "name": "Grand Roof | المنيو",
+  "id": "./",
+  "name": "Grand Roof",
   "short_name": "Grand Roof",
-  "description": "المنيو الإلكتروني لـ Grand Roof Café & Restaurant، فوه",
-  "lang": "ar",
-  "dir": "rtl",
-  "start_url": "./",
+  "description": "منيو جراند روف كافيه ومطعم - Grand Roof Café & Restaurant",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#FAF6EF",
-  "theme_color": "#FAF6EF",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#0B0A09",
+  "theme_color": "#0B0A09",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icons-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

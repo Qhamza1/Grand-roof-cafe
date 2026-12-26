@@ -1,0 +1,66 @@
+/* Shared Grand Roof theme for contact / location pages */
+body.theme{--bg:#0B1F24;--bg2:#08171B;--terra:#C8553D;--terra2:#E07A5F;--cream:#F4EBD9;--sage:#8FAF8A;
+  --gold:var(--terra);--gold2:var(--cream);--tx:var(--cream);--disp:'Playfair Display','Times New Roman',serif;--lal:'Cairo',Tahoma,system-ui,sans-serif;
+  background:linear-gradient(var(--bg),var(--bg2)) fixed;color:var(--cream)}
+.theme .top.sub{background:rgba(8,23,27,.94);border-bottom:1px solid rgba(200,85,61,.55)}
+.theme .brand img{width:52px;height:52px;border:1px solid rgba(244,235,217,.35)}
+.theme .links{gap:26px;font-weight:600}
+.theme .links a:hover{color:var(--terra2)}
+.theme .ptitle{font-family:var(--lal);font-weight:800;color:var(--cream)}
+html[lang=en] .theme .ptitle{font-family:var(--disp);font-weight:600}
+.theme .ptitle::after{content:"";display:block;width:56px;height:3px;border-radius:3px;background:var(--terra);margin-top:10px}
+.theme .crow{border-color:rgba(200,85,61,.5);border-radius:24px;background:rgba(244,235,217,.04);color:var(--terra2);box-shadow:0 14px 30px -22px #000}
+.theme .crow:hover,.theme .crow:active{border-color:var(--terra);background:rgba(200,85,61,.12);transform:translateY(-2px)}
+.theme .mapwrap,.theme .hours{border-color:rgba(200,85,61,.5);border-radius:24px}
+.theme .hours h2{color:var(--cream)}
+.theme .hours th,.theme .hours td{border-top-color:rgba(244,235,217,.12)}
+.theme .hours tr.today th,.theme .hours tr.today td{color:var(--terra2)}
+.theme .mapbtn{border-color:var(--terra);color:var(--cream)}
+.theme .mapbtn.big{background:var(--terra);color:var(--cream);border-color:var(--terra)}
+.theme .devfoot{border-top-color:rgba(200,85,61,.3)}
+.theme .lang{border-color:rgba(244,235,217,.45)}
+.theme .page{padding-top:98px}
+.paypage .pamt{font-size:15px}
+.paypage .pm{border:1px solid rgba(200,85,61,.5);border-radius:24px;background:rgba(244,235,217,.04);padding:16px;box-shadow:0 14px 30px -22px #000}
+.paypage .pmb button,.paypage .pmb a{border:1px solid var(--terra);color:var(--cream);background:transparent;border-radius:28px}
+.paypage .pmb .go{background:var(--terra);color:var(--cream)}
+.paypage .pnote{opacity:.7}
+
+/* ---- payment redesign ---- */
+.paypage{display:flex;flex-direction:column;gap:14px}
+.paypage .pamt{gap:8px;font-weight:600;color:var(--cream)}
+.paypage .pchips{display:flex;gap:8px;direction:ltr}
+.paypage .pchips button{flex:1;padding:10px 0;border-radius:14px;border:1px solid rgba(244,235,217,.22);background:rgba(244,235,217,.05);color:var(--cream);font:700 15px 'Manrope',sans-serif}
+.paypage .pchips button.on,.paypage .pchips button:active{background:rgba(200,85,61,.22);border-color:var(--terra)}
+.paypage .pm{gap:14px;padding:18px;border-radius:26px;background:linear-gradient(160deg,rgba(244,235,217,.08),rgba(244,235,217,.02));position:relative;overflow:hidden}
+.paypage .pm::before{content:"";position:absolute;inset-block:18px;inset-inline-start:0;width:4px;border-radius:0 4px 4px 0;background:var(--terra)}
+.paypage .pm-insta::before{background:#9B4DE0}
+.paypage .pm-voda::before{background:#E60000}
+.paypage .pmh{gap:14px}
+.paypage .plogo{flex:none;width:68px;height:68px;border-radius:20px;background:#F4EBD9;display:grid;place-items:center;overflow:hidden;box-shadow:0 8px 18px -10px #000,inset 0 0 0 1px rgba(0,0,0,.06)}
+.paypage .plogo img{width:118%;height:118%;max-width:none;display:block}
+.paypage .pmh b{font-size:19px;color:var(--cream)}
+.paypage .pmh small{font-size:13px;opacity:.7;line-height:1.6}
+.paypage .pnum{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:14px 16px;border-radius:16px;border:1px dashed rgba(244,235,217,.35);background:rgba(0,0,0,.22);color:var(--cream);direction:ltr}
+.paypage .pnum span{font:700 20px/1 'Manrope',sans-serif;letter-spacing:.04em}
+.paypage .pnum svg{opacity:.75;flex:none}
+.paypage .pnum:active{border-color:var(--terra);background:rgba(200,85,61,.14)}
+.paypage .pmb{gap:10px}
+.paypage .pmb button,.paypage .pmb a{padding:13px 10px;border-radius:16px;font-size:15px;font-weight:700;font-family:var(--lal)}
+.paypage .pmb .go{box-shadow:0 10px 20px -12px var(--terra)}
+.paypage .pmb .go:active{transform:scale(.98)}
+.paypage .pnote{text-align:center;font-size:12.5px}
+
+/* map fallback sits behind the iframe: visible if the embed is blank/offline */
+.theme .mapwrap{position:relative}
+.theme .mapwrap .mapfall{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--terra2);font-weight:700;background:radial-gradient(circle at 50% 40%,rgba(200,85,61,.18),transparent 60%),#0E1A1D;text-align:center;padding:16px}
+.theme .mapwrap iframe{position:relative;z-index:1;background:transparent}
+
+/* ---- amount field: one box, unit and number never share a position ---- */
+.paypage .pfield{display:flex;align-items:stretch;direction:rtl;border:1px solid rgba(244,235,217,.28);border-radius:14px;background:rgba(244,235,217,.05);transition:border-color .2s,background .2s}
+.paypage .pfield:focus-within{border-color:var(--terra);background:rgba(200,85,61,.08)}
+.paypage .pfield em{flex:none;display:flex;align-items:center;padding:0 18px;font-style:normal;font-weight:700;font-size:15px;color:var(--terra2);border-inline-end:1px solid rgba(244,235,217,.16)}
+.paypage .pamt input{flex:1;min-width:0;width:auto;border:0;background:transparent;border-radius:0;padding:16px 18px;font:700 30px/1.2 'Manrope',sans-serif;letter-spacing:.02em;text-align:right;color:var(--cream);-moz-appearance:textfield}
+.paypage .pamt input::-webkit-outer-spin-button,.paypage .pamt input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.paypage .pamt input:focus{outline:0}
+.paypage .pamt input::placeholder{color:rgba(244,235,217,.3)}

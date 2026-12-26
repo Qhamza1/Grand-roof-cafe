@@ -1,0 +1,31 @@
+/* Shared bottom bar: Menu / Contact / Location / Pay.
+   Flat, hairline top, one small copper mark on the current page. */
+body.has-nav{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+body.has-nav .bnav{display:flex;justify-content:center;position:fixed;z-index:70;inset-inline:0;bottom:0;left:0;right:0;transform:none;width:auto;max-width:none;
+  height:calc(62px + env(safe-area-inset-bottom));padding:0 8px env(safe-area-inset-bottom);
+  background:#081A1E;border:0;border-top:1px solid rgba(244,235,217,.14);border-radius:0;box-shadow:none;
+  color:rgba(244,235,217,.5);transition:transform .25s ease}
+body.has-nav .bnav a{flex:1;max-width:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  font-size:11px;font-weight:600;letter-spacing:.01em;position:relative;border-radius:0;background:none;transition:color .2s}
+body.has-nav .bnav a svg{stroke-width:1.5}
+body.has-nav .bnav a:hover{color:rgba(244,235,217,.85)}
+body.has-nav .bnav a.on{color:#F4EBD9;background:none}
+body.has-nav .bnav a.on svg{color:#F4EBD9}
+body.has-nav .bnav a.on::after{content:"";position:absolute;top:-1px;left:50%;margin-left:-11px;width:22px;height:2px;border-radius:0;background:#C8553D}
+body.has-nav .bnav a:focus-visible{outline:1px solid #E07A5F;outline-offset:-6px}
+/* keyboard open: the bar steps aside instead of riding above the keys */
+body.kb .bnav{transform:translateY(110%)!important}
+body.has-nav .toast{bottom:84px;background:#C8553D;color:#F4EBD9}
+body.kb .toast{bottom:20px}
+
+/* slimmer top bar on inner pages (the bottom bar carries the navigation on phones) */
+@media(max-width:767px){
+  .theme .top.sub{padding:8px 16px}
+  .theme .brand img{width:40px;height:40px}
+  .theme .page{padding-top:72px}
+}
+@media(min-width:768px){
+  body.has-nav{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  body.has-nav .bnav{left:50%;right:auto;transform:translateX(-50%);width:420px;bottom:14px;height:58px;padding-bottom:0;border:1px solid rgba(244,235,217,.14)}
+  body.kb .bnav{transform:translateX(-50%) translateY(140%)!important}
+}

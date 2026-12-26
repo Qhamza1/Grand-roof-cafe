@@ -1,0 +1,44 @@
+/* Grand Roof Café: espresso, cream and brass. Photography first. */
+.cv.gcafe{--paper:#1E120C;--card:#2D1D14;--ink:#F8EEE0;--teal:#D9AD72;--teal2:#EDCB98;--gold:#C99A5F;--gold2:#EDCB98;--line:rgba(217,173,114,.28);--mist:#2D1D14;--disp:'Cormorant Garamond',serif;background:#1E120C;color:var(--ink)}
+.cv.gcafe .top.sub{background:linear-gradient(rgba(30,18,12,.96),rgba(30,18,12,.82));border-bottom:1px solid var(--line)}
+.cv.gcafe .hs{background:none}
+.gcafe .chero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:81px 0 6px;background:var(--paper);overflow:hidden}
+.gcafe .chero .bg{width:100%;height:270px;object-fit:cover;object-position:50% 38%;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
+.gcafe .emblem{position:relative;width:96px;height:96px;margin-top:-52px;border-radius:50%;border:1px solid var(--gold2);padding:4px;background:var(--paper);box-shadow:0 0 0 7px var(--paper)}
+.gcafe .ch-name{font:700 40px/1.4 'Reem Kufi',sans-serif;color:var(--ink);margin:14px 0 0}
+.gcafe .ch-sub{display:flex;align-items:center;gap:12px;font:600 15px Cairo,sans-serif;color:var(--gold2);margin:0}
+.gcafe .ch-sub::before,.gcafe .ch-sub::after{content:"";width:40px;height:1px;background:var(--gold)}
+.cv.gcafe .top.sub .bbmark{visibility:hidden}
+body.gcafe.insec .chero{display:none}
+/* sections: photo mosaic, every fifth tile spans the row */
+.gcafe .cats{gap:12px;padding-top:18px}
+.gcafe .cat{position:relative;border:0;border-radius:18px;aspect-ratio:3/4;box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.gcafe .cat:nth-child(5n+1){grid-column:1/-1;aspect-ratio:4/3}
+.gcafe .catph{position:absolute;inset:0;aspect-ratio:auto}
+.gcafe .cat::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 42%,rgba(20,11,7,.94))}
+.gcafe .cat::before{content:"";position:absolute;z-index:2;inset:7px;border:1px solid rgba(237,203,152,.4);border-radius:12px}
+.gcafe .catb{position:absolute;z-index:3;left:0;right:0;bottom:0;border:0;padding:0 14px 18px}
+.gcafe .catb b{font:700 19px/1.45 'Reem Kufi',sans-serif;color:#FFF7EA}
+.gcafe .cat:nth-child(5n+1) .catb b{font-size:28px}
+.gcafe .catb small{color:var(--gold2)}
+.gcafe .catb i{display:none}
+/* section page */
+.cv.gcafe .allc{display:table;margin:0 auto 6px;background:var(--card);border-color:var(--line)}
+.cv.gcafe .sh{flex-direction:column;gap:0;text-align:center;border:0;margin-bottom:20px}
+.cv.gcafe .sh .cnt{display:none}
+.cv.gcafe .sh .pair{display:flex;flex-direction:column;align-items:center}
+.cv.gcafe .sh .ar{font:700 34px/1.5 'Reem Kufi',sans-serif;color:var(--ink)}
+.cv.gcafe .sh .en{letter-spacing:0;text-transform:none;font:italic 600 19px 'Cormorant Garamond',serif;color:var(--gold2)}
+.cv.gcafe .sh::after{content:"";width:64px;height:2px;margin-top:10px;background:var(--gold)}
+.cv.gcafe .cgrid{gap:12px}
+@media(min-width:800px){.cv.gcafe .cgrid,.cv.gcafe .cats{grid-template-columns:repeat(4,1fr)}}
+.cv.gcafe .ci{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.gcafe .ci .cb{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;text-align:center;padding:12px 8px 14px}
+.gcafe .cb .pair{display:flex;flex-direction:column;align-items:center}
+.gcafe .cb .pair .en{color:rgba(248,238,224,.62)}
+.cv.gcafe .pp{background:none;box-shadow:none;padding:0;color:var(--gold2)}
+.cv.gcafe .pp strong{font-size:23px;color:var(--gold2)}
+.cv.gcafe .pp small{color:var(--gold)}
+.cv.gcafe .msheet{background:var(--card);border:1px solid var(--line)}
+.cv.gcafe .mname-en{color:rgba(248,238,224,.7)}
+.gcafe .chero .ch-sub{flex-direction:row;justify-content:center}
