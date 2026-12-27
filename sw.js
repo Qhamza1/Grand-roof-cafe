@@ -1,7 +1,7 @@
 /* Grand Roof — service worker. Whole site works offline; fonts are cached after the first online visit. */
 'use strict';
 var VERSION='v15';
-var SHELL_CACHE='gr-shell-'+VERSION, IMG_CACHE='gr-img-v3', FONT_CACHE='gr-font-v1';
+var SHELL_CACHE='gr-shell-'+VERSION, IMG_CACHE='gr-img-v4', FONT_CACHE='gr-font-v1';
 var KEEP=[SHELL_CACHE,IMG_CACHE,FONT_CACHE];
 var SHELL=[
  "index.html",
